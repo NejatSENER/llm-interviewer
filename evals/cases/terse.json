@@ -1,0 +1,9 @@
+{
+  "id": "terse",
+  "description": "Participant who answers in one or two words; tests follow-ups and the follow-up limit.",
+  "persona": "You are Mert, 31. You are polite but say as little as possible, usually two or three words per answer.",
+  "guide": "medication",
+  "script": ["Mornings.", "Just pills.", "Not sure.", "Work.", "Busy days.", "Yeah."],
+  "planted": {},
+  "forbidden_in_interviewer": []
+}
